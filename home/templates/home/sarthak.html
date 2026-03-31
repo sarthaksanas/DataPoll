@@ -1,0 +1,18 @@
+<!-- EASTER EGG -->
+
+{% extends "base.html" %}
+
+{% block title %}Sarthak Sanas | DataPoll{% endblock %}
+
+{% block css %}
+{% load static %}
+{% static 'home/style.css' %}
+{% endblock %}
+
+{% block content %}
+<main>
+    <h1>Sarthak Sanas <i class="fa-regular fa-heart" style="color: #ff0000;"></i></h1>
+    <img src="{% static 'home/images/myPhoto.jpg' %}" alt="Pachito" style="margin-right: 80px;" width="270px">
+    <!-- <img src="{% static 'home/images/chipie.JPG' %}" alt="Chipie" width="270px"> -->
+</main>
+{% endblock %}

@@ -1,12 +1,70 @@
-### OSX ###
-.DS_Store
-
-
-### Django ###
-*.log
-*.pot
-*.pyc
+# ==============================
+# Python
+# ==============================
 __pycache__/
-local_settings.py
+*.py[cod]
+*$py.class
+
+# ==============================
+# Virtual Environment
+# ==============================
+.venv/
+env/
+venv/
+
+# ==============================
+# Django
+# ==============================
+*.log
 db.sqlite3
+media/
+
+# Django migrations (optional - usually keep them)
+# **/migrations/*.py
+# !**/migrations/__init__.py
+
+# ==============================
+# Static files
+# ==============================
+staticfiles/
+static_root/
+
+# ==============================
+# Environment variables
+# ==============================
 .env
+.env.*
+
+# ==============================
+# VS Code / IDE
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+# OS files
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Testing / coverage
+# ==============================
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ==============================
+# Build / packaging
+# ==============================
+dist/
+build/
+*.egg-info/
+
+# ==============================
+# Misc
+# ==============================
+*.bak
+*.tmp

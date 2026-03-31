@@ -1,5 +1,5 @@
 """
-Django settings for Sondi.
+Django settings for DataPoll.
 """
 
 from pathlib import Path
@@ -46,7 +46,7 @@ MIDDLEWARE = [
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
 
-ROOT_URLCONF = 'Sondi.urls'
+ROOT_URLCONF = 'DataPoll.urls'
 
 TEMPLATES = [
     {
@@ -64,7 +64,7 @@ TEMPLATES = [
     },
 ]
 
-WSGI_APPLICATION = 'Sondi.wsgi.application'
+WSGI_APPLICATION = 'DataPoll.wsgi.application'
 
 
 # Database

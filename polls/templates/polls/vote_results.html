@@ -2,7 +2,7 @@
 
 {% extends "base.html" %}
 
-{% block title %}Results | Sondi{% endblock %}
+{% block title %}Results | DataPoll{% endblock %}
 
 {% block css %}
 {% load static %}
@@ -52,7 +52,7 @@ class="selected"
     <!-- Graph display -->
     <div class="hidden" id="graphContainer"></div>
     <p id="graph-error-message" class="hidden display-error-message">We are unable to display a graph for polls with no votes</p>
-    <h3>Thank you for voting with Sondi <i class="fa-regular fa-face-smile"></i></h3>
+    <h3>Thank you for voting with DataPoll <i class="fa-regular fa-face-smile"></i></h3>
     <!-- Close button -->
     {% block closeButton %}
     <a href="{% url 'home:index' %}" class="button">Close</a>

@@ -1,5 +1,5 @@
 """
-Root URL configuration for Sondi, routing to app-specific URL configurations.
+Root URL configuration for DataPoll, routing to app-specific URL configurations.
 """
 
 from django.conf import settings
